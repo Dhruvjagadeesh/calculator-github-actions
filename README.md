@@ -163,7 +163,7 @@ This project demonstrates practical understanding of:
 
 ## 👩‍💻 Author
 
-**Huma**
-**Dhruv Jagadeesh**
-**Ashmitha Sri Anand**
+**Huma**,
+**Dhruv Jagadeesh**,
+**Ashmitha Sri Anand**,
 **Niraj Kumar**
